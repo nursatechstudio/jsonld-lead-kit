@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T16:23:53.632Z",
+  "generatedAt": "2026-11-28T15:16:11.320Z",
   "count": 6,
   "leads": [
     {
@@ -40,14 +40,26 @@
     },
     {
       "type": "JobPosting",
-      "name": "VP of Engineering",
+      "name": "Senior Word Press / WooCommerce Engineer",
+      "url": "https://hralacarte.ca",
+      "description": "&lt;img alt=&quot;&quot; height=&quot;39&quot; src=&quot;https://assets.jazz.co/customers/customer_20220520174601_8WUDFXNTYQVOOE4G/layout/20261127231446-image.png&quot; width=&quot;161&quot;&gt;&lt;br&gt;&lt;br&gt;&lt;span&gt;&lt;span&gt;&l",
+      "location": "Kitchener, Ontario, Canada",
+      "salary": "0/year",
+      "posted": "2026-11-28",
+      "validThrough": "2026-12-28",
+      "organization": "HR à la carte",
+      "source": "WeWorkRemotely · Full-Stack"
+    },
+    {
+      "type": "JobPosting",
+      "name": "Senior Site Reliability Engineer - FedRAMP",
       "url": "https://weworkremotely.com",
-      "description": "&lt;h1&gt;Vice President of Engineering&lt;/h1&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Shape the future of trust in the age of AI&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;At Oscilar, we&#39;re building the most advanced AI Risk Decisioning™ Pl",
-      "location": "Remote",
-      "salary": "100000/year",
-      "posted": "2026-11-27",
-      "validThrough": "2026-12-27",
-      "organization": "Oscilar",
+      "description": "&lt;p&gt;Bitwarden empowers enterprises, developers, and individuals to securely store and share&amp;nbsp;sensitive data. With a transparent, open-source approach to password management, secrets&amp;nbsp;management, and passwordless and pas",
+      "location": "TELECOMMUTE",
+      "salary": "0/year",
+      "posted": "2026-11-28",
+      "validThrough": "2026-12-28",
+      "organization": "Bitwarden",
       "source": "WeWorkRemotely · Full-Stack"
     },
     {
@@ -61,18 +73,6 @@
       "validThrough": "2026-12-06",
       "organization": "Contra",
       "source": "WeWorkRemotely · Design"
-    },
-    {
-      "type": "JobPosting",
-      "name": "Cloud Engineer",
-      "url": "https://knack.com",
-      "description": "&lt;p dir=&quot;ltr&quot;&gt;&lt;strong&gt;Location: US Based (Full-Time, Remote) or International Contractor (Full-Time, Remote)&lt;/strong&gt;&lt;/p&gt; &lt;p dir=&quot;ltr&quot;&gt;If US-Based:&lt;br&gt;This will be a remote position bas",
-      "location": "TELECOMMUTE",
-      "salary": "0/year",
-      "posted": "2026-11-10",
-      "validThrough": "2026-12-10",
-      "organization": "Knack",
-      "source": "WeWorkRemotely · DevOps"
     }
   ]
 }
