@@ -1,7 +1,19 @@
 {
-  "generatedAt": "2026-11-28T15:16:11.320Z",
+  "generatedAt": "2026-11-29T15:18:19.437Z",
   "count": 6,
   "leads": [
+    {
+      "type": "JobPosting",
+      "name": "Senior Shopify Developer (Remote + Flexible)",
+      "url": "https://resources.storetasker.com/become-an-expert?apply=true&amp;source=weworkremotely_best_2021",
+      "description": "&lt;h1&gt;Shopify developers love to freelance with Storetasker.&lt;/h1&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Endless, quality clients: &lt;/strong&gt;from well known DTC brands to top agencies.&amp;nbsp;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Fu",
+      "location": "TELECOMMUTE",
+      "salary": "0/year",
+      "posted": "2024-05-13",
+      "validThrough": "2026-12-29",
+      "organization": "Storetasker",
+      "source": "WeWorkRemotely · Full-Stack"
+    },
     {
       "type": "JobPosting",
       "name": "Senior Independent AI Engineer / Architect",
@@ -28,38 +40,14 @@
     },
     {
       "type": "JobPosting",
-      "name": "Senior Shopify Developer (Remote + Flexible)",
-      "url": "https://resources.storetasker.com/become-an-expert?apply=true&amp;source=weworkremotely_best_2021",
-      "description": "&lt;h1&gt;Shopify developers love to freelance with Storetasker.&lt;/h1&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Endless, quality clients: &lt;/strong&gt;from well known DTC brands to top agencies.&amp;nbsp;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Fu",
-      "location": "TELECOMMUTE",
-      "salary": "0/year",
-      "posted": "2024-05-13",
-      "validThrough": "2026-11-29",
-      "organization": "Storetasker",
-      "source": "WeWorkRemotely · Full-Stack"
-    },
-    {
-      "type": "JobPosting",
-      "name": "Senior Word Press / WooCommerce Engineer",
-      "url": "https://hralacarte.ca",
-      "description": "&lt;img alt=&quot;&quot; height=&quot;39&quot; src=&quot;https://assets.jazz.co/customers/customer_20220520174601_8WUDFXNTYQVOOE4G/layout/20261127231446-image.png&quot; width=&quot;161&quot;&gt;&lt;br&gt;&lt;br&gt;&lt;span&gt;&lt;span&gt;&l",
-      "location": "Kitchener, Ontario, Canada",
-      "salary": "0/year",
-      "posted": "2026-11-28",
-      "validThrough": "2026-12-28",
-      "organization": "HR à la carte",
-      "source": "WeWorkRemotely · Full-Stack"
-    },
-    {
-      "type": "JobPosting",
-      "name": "Senior Site Reliability Engineer - FedRAMP",
+      "name": "BIOS Senior/Lead Software Engineer",
       "url": "https://weworkremotely.com",
-      "description": "&lt;p&gt;Bitwarden empowers enterprises, developers, and individuals to securely store and share&amp;nbsp;sensitive data. With a transparent, open-source approach to password management, secrets&amp;nbsp;management, and passwordless and pas",
-      "location": "TELECOMMUTE",
+      "description": "&lt;h3&gt;Company Description&lt;/h3&gt;&lt;p&gt;Arista Networks is an industry leader in data-driven, client-to-cloud networking for large data center, campus and routing environments. What sets us apart is our relentless pursuit of innova",
+      "location": "Vancouver, BC, Canada",
       "salary": "0/year",
-      "posted": "2026-11-28",
-      "validThrough": "2026-12-28",
-      "organization": "Bitwarden",
+      "posted": "2026-11-29",
+      "validThrough": "2026-12-29",
+      "organization": "Arista Networks",
       "source": "WeWorkRemotely · Full-Stack"
     },
     {
@@ -72,6 +60,18 @@
       "posted": "2026-10-07",
       "validThrough": "2026-12-06",
       "organization": "Contra",
+      "source": "WeWorkRemotely · Design"
+    },
+    {
+      "type": "JobPosting",
+      "name": "Senior UX Designer",
+      "url": "https://seatgeek.com/",
+      "description": "&lt;h3&gt;&lt;strong&gt;What you&amp;rsquo;ll do&lt;/strong&gt;&lt;/h3&gt; &lt;ul&gt; &lt;li&gt;Deeply understand the needs, motivations, and behaviors of fans, sellers, teams, and artists&lt;/li&gt; &lt;li&gt;Set direction by creating clea",
+      "location": "United States of America",
+      "salary": "100000/year",
+      "posted": "2026-09-30",
+      "validThrough": "2026-12-29",
+      "organization": "Seat Geek",
       "source": "WeWorkRemotely · Design"
     }
   ]
