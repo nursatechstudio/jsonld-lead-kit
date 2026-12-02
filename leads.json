@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T18:46:54.333Z",
-  "count": 3,
+  "generatedAt": "2026-12-02T01:43:57.874Z",
+  "count": 8,
   "leads": [
     {
       "type": "JobPosting",
@@ -28,15 +28,75 @@
     },
     {
       "type": "JobPosting",
-      "name": "Associate Principal Engineer - SAP FICO Consultant",
-      "url": "https://weworkremotely.com",
-      "description": "&lt;h3&gt;Company Description&lt;/h3&gt;&lt;p&gt;We are a Digital Product Engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work on a scale across all device",
-      "location": "Remote, Remote, Canada",
+      "name": "Senior Independent Software Developer ($90-$170/hr)",
+      "url": "https://build.a.team/wwrfastrackreferral",
+      "description": "&lt;div&gt;Imagine choosing your projects, collaborating with the best, and keeping every dollar you earn.&lt;br&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;At A·Team, we’ve turned this vision into reality for top-tier independent softwar",
+      "location": "TELECOMMUTE",
       "salary": "0/year",
-      "posted": "2026-11-30",
-      "validThrough": "2026-12-30",
-      "organization": "Nagarro",
+      "posted": "2024-06-16",
+      "validThrough": "2026-12-03",
+      "organization": "A.Team",
       "source": "WeWorkRemotely · Full-Stack"
+    },
+    {
+      "type": "JobPosting",
+      "name": "Early Childhood Math Teacher",
+      "url": "http://www.thethinkacademy.com",
+      "description": "&lt;p&gt;&lt;strong&gt;Job Title:&lt;/strong&gt;&lt;span&gt;&amp;nbsp;PreK / K Math Teacher&lt;/span&gt;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Job type:&amp;nbsp;&lt;/strong&gt;&lt;span&gt;Full-Time - 40 hours/week (W-2)&lt;/span&gt;&lt;/p&gt; &",
+      "location": "Remote",
+      "salary": "25000/year",
+      "posted": "2026-12-02",
+      "validThrough": "2027-01-01",
+      "organization": "Think Academy US",
+      "source": "WeWorkRemotely · Full-Stack"
+    },
+    {
+      "type": "JobPosting",
+      "name": "RVP, Solution Engineering - Southwest",
+      "url": "https://weworkremotely.com",
+      "description": "&lt;p&gt;At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; y",
+      "location": "US-CA-Remote",
+      "salary": "100000/year",
+      "posted": "2026-12-01",
+      "validThrough": "2026-12-31",
+      "organization": "Snowflake",
+      "source": "WeWorkRemotely · Full-Stack"
+    },
+    {
+      "type": "JobPosting",
+      "name": "Senior 3D Designer",
+      "url": "http://bit.ly/3kLhMdk",
+      "description": "&lt;h2 data-level=&quot;2&quot;&gt;&lt;strong&gt;About Contra Labs&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Contra Labs sits at the intersection of human creativity and AI. We partner with leading AI labs and product companies to improve their to",
+      "location": "TELECOMMUTE",
+      "salary": "0/year",
+      "posted": "2026-10-07",
+      "validThrough": "2026-12-06",
+      "organization": "Contra",
+      "source": "WeWorkRemotely · Design"
+    },
+    {
+      "type": "JobPosting",
+      "name": "Senior UX Designer",
+      "url": "https://seatgeek.com/",
+      "description": "&lt;h3&gt;&lt;strong&gt;What you&amp;rsquo;ll do&lt;/strong&gt;&lt;/h3&gt; &lt;ul&gt; &lt;li&gt;Deeply understand the needs, motivations, and behaviors of fans, sellers, teams, and artists&lt;/li&gt; &lt;li&gt;Set direction by creating clea",
+      "location": "United States of America",
+      "salary": "100000/year",
+      "posted": "2026-09-30",
+      "validThrough": "2026-12-29",
+      "organization": "Seat Geek",
+      "source": "WeWorkRemotely · Design"
+    },
+    {
+      "type": "JobPosting",
+      "name": "DevOps Engineer",
+      "url": "https://www.MANTECH.com",
+      "description": "&lt;article&gt; &lt;div&gt; &lt;div&gt; &lt;h3&gt; Description &amp;amp; Requirements &lt;/h3&gt; &lt;/div&gt; &lt;/div&gt; &lt;div&gt; &lt;div&gt; &lt;div&gt; &lt;div&gt; &lt;div&gt; Unlock the secrets of intelligence with MANTECH! Join a ",
+      "location": "United States",
+      "salary": "75000/year",
+      "posted": "2026-12-01",
+      "validThrough": "2026-12-31",
+      "organization": "MANTECH",
+      "source": "WeWorkRemotely · DevOps"
     }
   ]
 }

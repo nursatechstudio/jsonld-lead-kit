@@ -1,9 +1,14 @@
-# Leads collected — 2026-11-30T18:46:54.333Z
+# Leads collected — 2026-12-02T01:43:57.874Z
 
-Total: **3** leads (from public JSON-LD).
+Total: **8** leads (from public JSON-LD).
 
 | Type | Name | Organization | Salary | Location | Posted | Source |
 |---|---|---|---|---|---|---|
 | JobPosting | Senior Shopify Developer (Remote + Flexible) | Storetasker | 0/year | TELECOMMUTE | 2024-05-13 | WeWorkRemotely · Full-Stack |
 | JobPosting | Senior Independent AI Engineer / Architect | A.Team | 0/year | TELECOMMUTE | 2024-06-16 | WeWorkRemotely · Full-Stack |
-| JobPosting | Associate Principal Engineer - SAP FICO Consultant | Nagarro | 0/year | Remote, Remote, Canada | 2026-11-30 | WeWorkRemotely · Full-Stack |
+| JobPosting | Senior Independent Software Developer ($90-$170/hr) | A.Team | 0/year | TELECOMMUTE | 2024-06-16 | WeWorkRemotely · Full-Stack |
+| JobPosting | Early Childhood Math Teacher | Think Academy US | 25000/year | Remote | 2026-12-02 | WeWorkRemotely · Full-Stack |
+| JobPosting | RVP, Solution Engineering - Southwest | Snowflake | 100000/year | US-CA-Remote | 2026-12-01 | WeWorkRemotely · Full-Stack |
+| JobPosting | Senior 3D Designer | Contra | 0/year | TELECOMMUTE | 2026-10-07 | WeWorkRemotely · Design |
+| JobPosting | Senior UX Designer | Seat Geek | 100000/year | United States of America | 2026-09-30 | WeWorkRemotely · Design |
+| JobPosting | DevOps Engineer | MANTECH | 75000/year | United States | 2026-12-01 | WeWorkRemotely · DevOps |
