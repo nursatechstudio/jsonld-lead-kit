@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T01:43:57.874Z",
-  "count": 8,
+  "generatedAt": "2026-12-03T06:40:16.628Z",
+  "count": 9,
   "leads": [
     {
       "type": "JobPosting",
@@ -40,26 +40,26 @@
     },
     {
       "type": "JobPosting",
-      "name": "Early Childhood Math Teacher",
-      "url": "http://www.thethinkacademy.com",
-      "description": "&lt;p&gt;&lt;strong&gt;Job Title:&lt;/strong&gt;&lt;span&gt;&amp;nbsp;PreK / K Math Teacher&lt;/span&gt;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Job type:&amp;nbsp;&lt;/strong&gt;&lt;span&gt;Full-Time - 40 hours/week (W-2)&lt;/span&gt;&lt;/p&gt; &",
-      "location": "Remote",
-      "salary": "25000/year",
-      "posted": "2026-12-02",
-      "validThrough": "2027-01-01",
-      "organization": "Think Academy US",
+      "name": "FULL TIME: Software Engineer Position - React and Rest",
+      "url": "http://yooli.co",
+      "description": "&lt;div&gt;&lt;strong&gt;Job description&lt;/strong&gt;&lt;/div&gt; &lt;ul&gt; &lt;li&gt;We are seeking a highly skilled &lt;strong&gt;Senior Software Engineer&lt;/strong&gt; to join our team and contribute to the transformative tech evolut",
+      "location": "TELECOMMUTE",
+      "salary": "0/year",
+      "posted": "2026-08-05",
+      "validThrough": "2027-01-02",
+      "organization": "Yooli",
       "source": "WeWorkRemotely · Full-Stack"
     },
     {
       "type": "JobPosting",
-      "name": "RVP, Solution Engineering - Southwest",
+      "name": "Business Process Engineer",
       "url": "https://weworkremotely.com",
-      "description": "&lt;p&gt;At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; y",
-      "location": "US-CA-Remote",
+      "description": "&lt;div&gt;&lt;span&gt;AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transformation.",
+      "location": "United States",
       "salary": "100000/year",
-      "posted": "2026-12-01",
-      "validThrough": "2026-12-31",
-      "organization": "Snowflake",
+      "posted": "2026-12-02",
+      "validThrough": "2027-01-01",
+      "organization": "Think Ahead",
       "source": "WeWorkRemotely · Full-Stack"
     },
     {
@@ -84,6 +84,18 @@
       "posted": "2026-09-30",
       "validThrough": "2026-12-29",
       "organization": "Seat Geek",
+      "source": "WeWorkRemotely · Design"
+    },
+    {
+      "type": "JobPosting",
+      "name": "Sets&amp;Props Concept Artist Internship",
+      "url": "https://lbox.es",
+      "description": "&lt;h2&gt;Your mission&lt;/h2&gt; Knock, knock...Any Lightboxer in the room?&lt;br&gt;&lt;p&gt;If you are passionate about 3D animated films and want to create magic cinematographic, you can´t let this opportunity go!&lt;/p&gt;We are lookin",
+      "location": "Córdoba, Andalusia, Spain",
+      "salary": "0/year",
+      "posted": "2026-11-23",
+      "validThrough": "2026-12-23",
+      "organization": "Lightbox Animation",
       "source": "WeWorkRemotely · Design"
     },
     {
