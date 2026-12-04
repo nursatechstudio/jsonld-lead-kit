@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-03T06:40:16.628Z",
+  "generatedAt": "2026-12-04T14:31:43.108Z",
   "count": 9,
   "leads": [
+    {
+      "type": "JobPosting",
+      "name": "Senior .NET Developer",
+      "url": "https://lemon.io",
+      "description": "&lt;p&gt;&lt;a href=&quot;https://lemon.io/for-developers/?utm_source=weworkremotely&amp;amp;utm_medium=job_ad&amp;amp;utm_campaign=supply_en_net_react/angular/vue_dec_2026_job_ad&quot;&gt;Lemon.io&lt;/a&gt; helps companies in the US and Eu",
+      "location": "Greece",
+      "salary": "0/year",
+      "posted": "2026-12-04",
+      "validThrough": "2027-01-03",
+      "organization": "Lemon.io",
+      "source": "WeWorkRemotely · Full-Stack"
+    },
+    {
+      "type": "JobPosting",
+      "name": "Senior Independent AI Engineer / Architect",
+      "url": "http://a.team/ai-jobs?utm_source=wwr&amp;utm_medium=post&amp;utm_campaign=wwrai",
+      "description": "&lt;p&gt;&lt;strong&gt;Senior Independent AI Engineer / Architect&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;&lt;em&gt;Remote | Americas, Europe, or Israel&lt;/em&gt;&lt;/p&gt; &lt;p&gt;Most AI engineers can find work.&lt;/p&gt; &lt;p&gt;Finding wor",
+      "location": "TELECOMMUTE",
+      "salary": "0/year",
+      "posted": "2024-06-16",
+      "validThrough": "2027-01-02",
+      "organization": "A.Team",
+      "source": "WeWorkRemotely · Full-Stack"
+    },
+    {
+      "type": "JobPosting",
+      "name": "Senior Independent Software Developer ($90-$170/hr)",
+      "url": "https://build.a.team/wwrfastrackreferral",
+      "description": "&lt;div&gt;Imagine choosing your projects, collaborating with the best, and keeping every dollar you earn.&lt;br&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;At A·Team, we’ve turned this vision into reality for top-tier independent softwar",
+      "location": "TELECOMMUTE",
+      "salary": "0/year",
+      "posted": "2024-06-16",
+      "validThrough": "2027-01-02",
+      "organization": "A.Team",
+      "source": "WeWorkRemotely · Full-Stack"
+    },
     {
       "type": "JobPosting",
       "name": "Senior Shopify Developer (Remote + Flexible)",
@@ -16,50 +52,14 @@
     },
     {
       "type": "JobPosting",
-      "name": "Senior Independent AI Engineer / Architect",
-      "url": "http://a.team/ai-jobs?utm_source=wwr&amp;utm_medium=post&amp;utm_campaign=wwrai",
-      "description": "&lt;p&gt;&lt;strong&gt;Senior Independent AI Engineer / Architect&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;&lt;em&gt;Remote | Americas, Europe, or Israel&lt;/em&gt;&lt;/p&gt; &lt;p&gt;Most AI engineers can find work.&lt;/p&gt; &lt;p&gt;Finding wor",
-      "location": "TELECOMMUTE",
-      "salary": "0/year",
-      "posted": "2024-06-16",
-      "validThrough": "2026-12-03",
-      "organization": "A.Team",
-      "source": "WeWorkRemotely · Full-Stack"
-    },
-    {
-      "type": "JobPosting",
-      "name": "Senior Independent Software Developer ($90-$170/hr)",
-      "url": "https://build.a.team/wwrfastrackreferral",
-      "description": "&lt;div&gt;Imagine choosing your projects, collaborating with the best, and keeping every dollar you earn.&lt;br&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;At A·Team, we’ve turned this vision into reality for top-tier independent softwar",
-      "location": "TELECOMMUTE",
-      "salary": "0/year",
-      "posted": "2024-06-16",
-      "validThrough": "2026-12-03",
-      "organization": "A.Team",
-      "source": "WeWorkRemotely · Full-Stack"
-    },
-    {
-      "type": "JobPosting",
-      "name": "FULL TIME: Software Engineer Position - React and Rest",
-      "url": "http://yooli.co",
-      "description": "&lt;div&gt;&lt;strong&gt;Job description&lt;/strong&gt;&lt;/div&gt; &lt;ul&gt; &lt;li&gt;We are seeking a highly skilled &lt;strong&gt;Senior Software Engineer&lt;/strong&gt; to join our team and contribute to the transformative tech evolut",
-      "location": "TELECOMMUTE",
-      "salary": "0/year",
-      "posted": "2026-08-05",
-      "validThrough": "2027-01-02",
-      "organization": "Yooli",
-      "source": "WeWorkRemotely · Full-Stack"
-    },
-    {
-      "type": "JobPosting",
-      "name": "Business Process Engineer",
+      "name": "Langfuse - Product Designer",
       "url": "https://weworkremotely.com",
-      "description": "&lt;div&gt;&lt;span&gt;AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transformation.",
-      "location": "United States",
+      "description": "&lt;h2&gt;Why Design at Langfuse&lt;/h2&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Your work will shape how engineers build with AI.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Langfuse is often the primary interface engineers use to debug, evaluate",
+      "location": "Germany",
       "salary": "100000/year",
-      "posted": "2026-12-02",
-      "validThrough": "2027-01-01",
-      "organization": "Think Ahead",
+      "posted": "2026-12-04",
+      "validThrough": "2027-01-03",
+      "organization": "ClickHouse",
       "source": "WeWorkRemotely · Full-Stack"
     },
     {
