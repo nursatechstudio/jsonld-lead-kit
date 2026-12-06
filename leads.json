@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-05T15:23:25.177Z",
-  "count": 8,
+  "generatedAt": "2026-12-06T15:26:27.214Z",
+  "count": 7,
   "leads": [
     {
       "type": "JobPosting",
       "name": "Senior .NET Developer",
       "url": "https://lemon.io",
       "description": "&lt;p&gt;&lt;a href=&quot;https://lemon.io/for-developers/?utm_source=weworkremotely&amp;amp;utm_medium=job_ad&amp;amp;utm_campaign=supply_en_net_react/angular/vue_dec_2026_job_ad&quot;&gt;Lemon.io&lt;/a&gt; helps companies in the US and Eu",
-      "location": "Bulgaria",
+      "location": "Indonesia",
       "salary": "0/year",
       "posted": "2026-12-04",
       "validThrough": "2027-01-03",
@@ -52,27 +52,15 @@
     },
     {
       "type": "JobPosting",
-      "name": "Middle Full-Stack Engineer (React, Java)",
+      "name": "Software Developer (.NETCore and React)",
       "url": "https://weworkremotely.com",
-      "description": "&lt;h3&gt;Company Description&lt;/h3&gt;&lt;p&gt;Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformati",
-      "location": "New York, NY, United States",
+      "description": "&lt;div&gt;Veriforce is the fastest-growing SaaS-technology and services company in the global supply chain risk management market. We help industry-leading companies create and maintain operating cultures and work environments that optimiz",
+      "location": "Remote, UK",
       "salary": "0/year",
-      "posted": "2026-12-05",
-      "validThrough": "2027-01-04",
-      "organization": "Miratech",
+      "posted": "2026-12-06",
+      "validThrough": "2027-01-05",
+      "organization": "Veriforce",
       "source": "WeWorkRemotely · Full-Stack"
-    },
-    {
-      "type": "JobPosting",
-      "name": "Senior 3D Designer",
-      "url": "http://bit.ly/3kLhMdk",
-      "description": "&lt;h2 data-level=&quot;2&quot;&gt;&lt;strong&gt;About Contra Labs&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Contra Labs sits at the intersection of human creativity and AI. We partner with leading AI labs and product companies to improve their to",
-      "location": "TELECOMMUTE",
-      "salary": "0/year",
-      "posted": "2026-10-07",
-      "validThrough": "2026-12-06",
-      "organization": "Contra",
-      "source": "WeWorkRemotely · Design"
     },
     {
       "type": "JobPosting",
@@ -88,15 +76,15 @@
     },
     {
       "type": "JobPosting",
-      "name": "DevOps Engineer",
-      "url": "https://www.MANTECH.com",
-      "description": "&lt;article&gt; &lt;div&gt; &lt;div&gt; &lt;h3&gt; Description &amp;amp; Requirements &lt;/h3&gt; &lt;/div&gt; &lt;/div&gt; &lt;div&gt; &lt;div&gt; &lt;div&gt; &lt;div&gt; &lt;div&gt; Unlock the secrets of intelligence with MANTECH! Join a ",
-      "location": "United States",
-      "salary": "75000/year",
-      "posted": "2026-12-01",
-      "validThrough": "2026-12-31",
-      "organization": "MANTECH",
-      "source": "WeWorkRemotely · DevOps"
+      "name": "Sets&amp;Props Concept Artist Internship",
+      "url": "https://lbox.es",
+      "description": "&lt;h2&gt;Your mission&lt;/h2&gt; Knock, knock...Any Lightboxer in the room?&lt;br&gt;&lt;p&gt;If you are passionate about 3D animated films and want to create magic cinematographic, you can´t let this opportunity go!&lt;/p&gt;We are lookin",
+      "location": "Córdoba, Andalusia, Spain",
+      "salary": "0/year",
+      "posted": "2026-11-23",
+      "validThrough": "2026-12-23",
+      "organization": "Lightbox Animation",
+      "source": "WeWorkRemotely · Design"
     }
   ]
 }
