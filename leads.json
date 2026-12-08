@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T18:50:51.826Z",
+  "generatedAt": "2026-12-08T17:54:37.576Z",
   "count": 7,
   "leads": [
     {
@@ -7,7 +7,7 @@
       "name": "Senior .NET Developer",
       "url": "https://lemon.io",
       "description": "&lt;p&gt;&lt;a href=&quot;https://lemon.io/for-developers/?utm_source=weworkremotely&amp;amp;utm_medium=job_ad&amp;amp;utm_campaign=supply_en_net_react/angular/vue_dec_2026_job_ad&quot;&gt;Lemon.io&lt;/a&gt; helps companies in the US and Eu",
-      "location": "Argentina",
+      "location": "Montenegro",
       "salary": "0/year",
       "posted": "2026-12-04",
       "validThrough": "2027-01-03",
@@ -52,14 +52,14 @@
     },
     {
       "type": "JobPosting",
-      "name": "Deployment Lead",
+      "name": "Bids and Proposals Specialist",
       "url": "https://weworkremotely.com",
-      "description": "&lt;h3&gt;Company Description&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;R26_0028574&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;At NIQ, we deliver the most complete and clear understanding of consumer buying behavior that reveals new pathways to growth. We are",
-      "location": "Chicago, IL, United States",
-      "salary": "100000/year",
-      "posted": "2026-12-07",
-      "validThrough": "2027-01-06",
-      "organization": "NielsenIQ",
+      "description": "&lt;h3&gt;Company Description&lt;/h3&gt;&lt;p&gt;We are SGS – the world&#39;s leading testing,&amp;nbsp;inspection&amp;nbsp;and certification company. We are recognized as the global benchmark for sustainability,&amp;nbsp;quality&amp;nbsp;a",
+      "location": "UK Field Based, , United Kingdom",
+      "salary": "0/year",
+      "posted": "2026-12-08",
+      "validThrough": "2027-01-07",
+      "organization": "SGS",
       "source": "WeWorkRemotely · Full-Stack"
     },
     {
