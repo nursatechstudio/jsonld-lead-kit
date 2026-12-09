@@ -1,66 +1,18 @@
 {
-  "generatedAt": "2026-12-08T17:54:37.576Z",
-  "count": 7,
+  "generatedAt": "2026-12-09T20:17:17.469Z",
+  "count": 2,
   "leads": [
     {
       "type": "JobPosting",
-      "name": "Senior .NET Developer",
-      "url": "https://lemon.io",
-      "description": "&lt;p&gt;&lt;a href=&quot;https://lemon.io/for-developers/?utm_source=weworkremotely&amp;amp;utm_medium=job_ad&amp;amp;utm_campaign=supply_en_net_react/angular/vue_dec_2026_job_ad&quot;&gt;Lemon.io&lt;/a&gt; helps companies in the US and Eu",
-      "location": "Montenegro",
-      "salary": "0/year",
-      "posted": "2026-12-04",
-      "validThrough": "2027-01-03",
-      "organization": "Lemon.io",
-      "source": "WeWorkRemotely · Full-Stack"
-    },
-    {
-      "type": "JobPosting",
-      "name": "Senior Independent AI Engineer / Architect",
-      "url": "http://a.team/ai-jobs?utm_source=wwr&amp;utm_medium=post&amp;utm_campaign=wwrai",
-      "description": "&lt;p&gt;&lt;strong&gt;Senior Independent AI Engineer / Architect&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;&lt;em&gt;Remote | Americas, Europe, or Israel&lt;/em&gt;&lt;/p&gt; &lt;p&gt;Most AI engineers can find work.&lt;/p&gt; &lt;p&gt;Finding wor",
-      "location": "TELECOMMUTE",
-      "salary": "0/year",
-      "posted": "2024-06-16",
-      "validThrough": "2027-01-02",
-      "organization": "A.Team",
-      "source": "WeWorkRemotely · Full-Stack"
-    },
-    {
-      "type": "JobPosting",
-      "name": "Senior Independent Software Developer ($90-$170/hr)",
-      "url": "https://build.a.team/wwrfastrackreferral",
-      "description": "&lt;div&gt;Imagine choosing your projects, collaborating with the best, and keeping every dollar you earn.&lt;br&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;At A·Team, we’ve turned this vision into reality for top-tier independent softwar",
-      "location": "TELECOMMUTE",
-      "salary": "0/year",
-      "posted": "2024-06-16",
-      "validThrough": "2027-01-02",
-      "organization": "A.Team",
-      "source": "WeWorkRemotely · Full-Stack"
-    },
-    {
-      "type": "JobPosting",
-      "name": "Senior Shopify Developer (Remote + Flexible)",
-      "url": "https://resources.storetasker.com/become-an-expert?apply=true&amp;source=weworkremotely_best_2021",
-      "description": "&lt;h1&gt;Shopify developers love to freelance with Storetasker.&lt;/h1&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Endless, quality clients: &lt;/strong&gt;from well known DTC brands to top agencies.&amp;nbsp;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Fu",
-      "location": "TELECOMMUTE",
-      "salary": "0/year",
-      "posted": "2024-05-13",
-      "validThrough": "2026-12-29",
-      "organization": "Storetasker",
-      "source": "WeWorkRemotely · Full-Stack"
-    },
-    {
-      "type": "JobPosting",
-      "name": "Bids and Proposals Specialist",
+      "name": "Senior Service Designer - 12 week contract",
       "url": "https://weworkremotely.com",
-      "description": "&lt;h3&gt;Company Description&lt;/h3&gt;&lt;p&gt;We are SGS – the world&#39;s leading testing,&amp;nbsp;inspection&amp;nbsp;and certification company. We are recognized as the global benchmark for sustainability,&amp;nbsp;quality&amp;nbsp;a",
-      "location": "UK Field Based, , United Kingdom",
+      "description": "&lt;h3&gt;Company Description&lt;/h3&gt;&lt;p&gt;Come join us and make a difference in the world!&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;NO AGENCIES PLEASE&lt;/strong&gt;&lt;/p&gt;&lt;h3&gt;Job Description&lt;/h3&gt;&lt;p&gt;&lt;strong&g",
+      "location": "London, England, United Kingdom",
       "salary": "0/year",
-      "posted": "2026-12-08",
-      "validThrough": "2027-01-07",
-      "organization": "SGS",
-      "source": "WeWorkRemotely · Full-Stack"
+      "posted": "2026-12-09",
+      "validThrough": "2027-01-08",
+      "organization": "NECSWS",
+      "source": "WeWorkRemotely · Design"
     },
     {
       "type": "JobPosting",
@@ -72,18 +24,6 @@
       "posted": "2026-09-30",
       "validThrough": "2026-12-29",
       "organization": "Seat Geek",
-      "source": "WeWorkRemotely · Design"
-    },
-    {
-      "type": "JobPosting",
-      "name": "Sets&amp;Props Concept Artist Internship",
-      "url": "https://lbox.es",
-      "description": "&lt;h2&gt;Your mission&lt;/h2&gt; Knock, knock...Any Lightboxer in the room?&lt;br&gt;&lt;p&gt;If you are passionate about 3D animated films and want to create magic cinematographic, you can´t let this opportunity go!&lt;/p&gt;We are lookin",
-      "location": "Córdoba, Andalusia, Spain",
-      "salary": "0/year",
-      "posted": "2026-11-23",
-      "validThrough": "2026-12-23",
-      "organization": "Lightbox Animation",
       "source": "WeWorkRemotely · Design"
     }
   ]
