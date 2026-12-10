@@ -1,19 +1,7 @@
 {
-  "generatedAt": "2026-12-09T20:17:17.469Z",
-  "count": 2,
+  "generatedAt": "2026-12-10T22:12:30.296Z",
+  "count": 5,
   "leads": [
-    {
-      "type": "JobPosting",
-      "name": "Senior Service Designer - 12 week contract",
-      "url": "https://weworkremotely.com",
-      "description": "&lt;h3&gt;Company Description&lt;/h3&gt;&lt;p&gt;Come join us and make a difference in the world!&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;NO AGENCIES PLEASE&lt;/strong&gt;&lt;/p&gt;&lt;h3&gt;Job Description&lt;/h3&gt;&lt;p&gt;&lt;strong&g",
-      "location": "London, England, United Kingdom",
-      "salary": "0/year",
-      "posted": "2026-12-09",
-      "validThrough": "2027-01-08",
-      "organization": "NECSWS",
-      "source": "WeWorkRemotely · Design"
-    },
     {
       "type": "JobPosting",
       "name": "Senior UX Designer",
@@ -25,6 +13,54 @@
       "validThrough": "2026-12-29",
       "organization": "Seat Geek",
       "source": "WeWorkRemotely · Design"
+    },
+    {
+      "type": "JobPosting",
+      "name": "Graphic Designer",
+      "url": "https://catakor.com/",
+      "description": "&lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;p class=&quot;text-body-sm multiline-text&quot; data-v-63470d6f=&quot;&quot;&gt;A leading supplement brand in its category in the U.S. market is expanding its creative team and looking for a talented Graphi",
+      "location": "United States of America",
+      "salary": "/year",
+      "posted": "2026-10-21",
+      "validThrough": "2026-12-20",
+      "organization": "Cata-Kor",
+      "source": "WeWorkRemotely · Design"
+    },
+    {
+      "type": "JobPosting",
+      "name": "Senior Product Designer",
+      "url": "https://weworkremotely.com",
+      "description": "&lt;p&gt;Greenlight is a family technology company on a mission to help families raise financially smart kids and navigate life together. Its suite of products — including the Greenlight app, debit card, Safe Family GPS trackers, and Family",
+      "location": "Atlanta (Remote Friendly)",
+      "salary": "0/year",
+      "posted": "2026-12-10",
+      "validThrough": "2027-01-09",
+      "organization": "Greenlight",
+      "source": "WeWorkRemotely · Design"
+    },
+    {
+      "type": "JobPosting",
+      "name": "MSP Mac Help Desk Guru (work from home)",
+      "url": "https://ignitionit.com",
+      "description": "&lt;p dir=&quot;ltr&quot;&gt;&lt;strong&gt;Fully Remote &amp;middot; Work from home &amp;middot; Full-time (Eastern or Pacific time zones) &amp;middot; Apple-first&amp;nbsp;&lt;/strong&gt;&lt;/p&gt; &lt;p dir=&quot;ltr&quot;&gt;&lt;strong&g",
+      "location": "TELECOMMUTE",
+      "salary": "50000/year",
+      "posted": "2026-10-27",
+      "validThrough": "2026-12-26",
+      "organization": "Ignition, Inc.",
+      "source": "WeWorkRemotely · DevOps"
+    },
+    {
+      "type": "JobPosting",
+      "name": "Cloud Engineer",
+      "url": "https://knack.com",
+      "description": "&lt;p dir=&quot;ltr&quot;&gt;&lt;strong&gt;Location: US Based (Full-Time, Remote) or International Contractor (Full-Time, Remote)&lt;/strong&gt;&lt;/p&gt; &lt;p dir=&quot;ltr&quot;&gt;If US-Based:&lt;br&gt;This will be a remote position bas",
+      "location": "TELECOMMUTE",
+      "salary": "0/year",
+      "posted": "2026-11-10",
+      "validThrough": "2026-12-10",
+      "organization": "Knack",
+      "source": "WeWorkRemotely · DevOps"
     }
   ]
 }
