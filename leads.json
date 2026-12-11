@@ -1,7 +1,79 @@
 {
-  "generatedAt": "2026-12-10T22:12:30.296Z",
-  "count": 5,
+  "generatedAt": "2026-12-11T23:04:24.053Z",
+  "count": 10,
   "leads": [
+    {
+      "type": "JobPosting",
+      "name": "Senior Independent AI Engineer / Architect",
+      "url": "http://a.team/ai-jobs?utm_source=wwr&amp;utm_medium=post&amp;utm_campaign=wwrai",
+      "description": "&lt;p&gt;&lt;strong&gt;Senior Independent AI Engineer / Architect&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;&lt;em&gt;Remote | Americas, Europe, or Israel&lt;/em&gt;&lt;/p&gt; &lt;p&gt;Most AI engineers can find work.&lt;/p&gt; &lt;p&gt;Finding wor",
+      "location": "TELECOMMUTE",
+      "salary": "0/year",
+      "posted": "2024-06-16",
+      "validThrough": "2027-01-02",
+      "organization": "A.Team",
+      "source": "WeWorkRemotely · Full-Stack"
+    },
+    {
+      "type": "JobPosting",
+      "name": "Senior Independent Software Developer ($90-$170/hr)",
+      "url": "https://build.a.team/wwrfastrackreferral",
+      "description": "&lt;div&gt;Imagine choosing your projects, collaborating with the best, and keeping every dollar you earn.&lt;br&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;At A·Team, we’ve turned this vision into reality for top-tier independent softwar",
+      "location": "TELECOMMUTE",
+      "salary": "0/year",
+      "posted": "2024-06-16",
+      "validThrough": "2027-01-02",
+      "organization": "A.Team",
+      "source": "WeWorkRemotely · Full-Stack"
+    },
+    {
+      "type": "JobPosting",
+      "name": "Senior Shopify Developer (Remote + Flexible)",
+      "url": "https://resources.storetasker.com/become-an-expert?apply=true&amp;source=weworkremotely_best_2021",
+      "description": "&lt;h1&gt;Shopify developers love to freelance with Storetasker.&lt;/h1&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Endless, quality clients: &lt;/strong&gt;from well known DTC brands to top agencies.&amp;nbsp;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Fu",
+      "location": "TELECOMMUTE",
+      "salary": "0/year",
+      "posted": "2024-05-13",
+      "validThrough": "2026-12-29",
+      "organization": "Storetasker",
+      "source": "WeWorkRemotely · Full-Stack"
+    },
+    {
+      "type": "JobPosting",
+      "name": "Senior .NET Developer",
+      "url": "https://lemon.io",
+      "description": "&lt;p&gt;&lt;a href=&quot;https://lemon.io/for-developers/?utm_source=weworkremotely&amp;amp;utm_medium=job_ad&amp;amp;utm_campaign=supply_en_net_react/angular/vue_dec_2026_job_ad&quot;&gt;Lemon.io&lt;/a&gt; helps companies in the US and Eu",
+      "location": "Haiti",
+      "salary": "0/year",
+      "posted": "2026-12-04",
+      "validThrough": "2027-01-03",
+      "organization": "Lemon.io",
+      "source": "WeWorkRemotely · Full-Stack"
+    },
+    {
+      "type": "JobPosting",
+      "name": "FULL TIME: Software Engineer Position - React and Rest",
+      "url": "http://yooli.co",
+      "description": "&lt;div&gt;&lt;strong&gt;Job description&lt;/strong&gt;&lt;/div&gt; &lt;ul&gt; &lt;li&gt;We are seeking a highly skilled &lt;strong&gt;Senior Software Engineer&lt;/strong&gt; to join our team and contribute to the transformative tech evolut",
+      "location": "TELECOMMUTE",
+      "salary": "0/year",
+      "posted": "2026-08-05",
+      "validThrough": "2027-01-02",
+      "organization": "Yooli",
+      "source": "WeWorkRemotely · Full-Stack"
+    },
+    {
+      "type": "JobPosting",
+      "name": "Senior Fullstack Developer (React.js / Node.js)",
+      "url": "http://career.proxify.io",
+      "description": "&lt;h3 dir=&quot;ltr&quot;&gt;&lt;strong&gt;The Role:&lt;/strong&gt;&lt;/h3&gt; &lt;p&gt;&lt;strong&gt;&amp;nbsp;&lt;/strong&gt;&lt;/p&gt; &lt;p dir=&quot;ltr&quot;&gt;We are looking for a Senior Fullstack Developer skilled in React.js and ",
+      "location": "TELECOMMUTE",
+      "salary": "0/year",
+      "posted": "2026-11-19",
+      "validThrough": "2026-12-24",
+      "organization": "Proxify AB",
+      "source": "WeWorkRemotely · Full-Stack"
+    },
     {
       "type": "JobPosting",
       "name": "Senior UX Designer",
@@ -48,18 +120,6 @@
       "posted": "2026-10-27",
       "validThrough": "2026-12-26",
       "organization": "Ignition, Inc.",
-      "source": "WeWorkRemotely · DevOps"
-    },
-    {
-      "type": "JobPosting",
-      "name": "Cloud Engineer",
-      "url": "https://knack.com",
-      "description": "&lt;p dir=&quot;ltr&quot;&gt;&lt;strong&gt;Location: US Based (Full-Time, Remote) or International Contractor (Full-Time, Remote)&lt;/strong&gt;&lt;/p&gt; &lt;p dir=&quot;ltr&quot;&gt;If US-Based:&lt;br&gt;This will be a remote position bas",
-      "location": "TELECOMMUTE",
-      "salary": "0/year",
-      "posted": "2026-11-10",
-      "validThrough": "2026-12-10",
-      "organization": "Knack",
       "source": "WeWorkRemotely · DevOps"
     }
   ]
