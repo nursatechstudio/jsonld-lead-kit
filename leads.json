@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T23:04:24.053Z",
-  "count": 10,
+  "generatedAt": "2026-12-12T21:50:21.561Z",
+  "count": 11,
   "leads": [
     {
       "type": "JobPosting",
@@ -43,7 +43,7 @@
       "name": "Senior .NET Developer",
       "url": "https://lemon.io",
       "description": "&lt;p&gt;&lt;a href=&quot;https://lemon.io/for-developers/?utm_source=weworkremotely&amp;amp;utm_medium=job_ad&amp;amp;utm_campaign=supply_en_net_react/angular/vue_dec_2026_job_ad&quot;&gt;Lemon.io&lt;/a&gt; helps companies in the US and Eu",
-      "location": "Haiti",
+      "location": "Viet Nam",
       "salary": "0/year",
       "posted": "2026-12-04",
       "validThrough": "2027-01-03",
@@ -100,14 +100,26 @@
     },
     {
       "type": "JobPosting",
-      "name": "Senior Product Designer",
+      "name": "Product Designer, Growth",
       "url": "https://weworkremotely.com",
-      "description": "&lt;p&gt;Greenlight is a family technology company on a mission to help families raise financially smart kids and navigate life together. Its suite of products — including the Greenlight app, debit card, Safe Family GPS trackers, and Family",
-      "location": "Atlanta (Remote Friendly)",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial f",
+      "location": "United States of America",
       "salary": "0/year",
-      "posted": "2026-12-10",
-      "validThrough": "2027-01-09",
-      "organization": "Greenlight",
+      "posted": "2026-12-12",
+      "validThrough": "2027-01-11",
+      "organization": "Anthropic",
+      "source": "WeWorkRemotely · Design"
+    },
+    {
+      "type": "JobPosting",
+      "name": "Senior Product Designer",
+      "url": "https://www.cortex.io",
+      "description": "&lt;p&gt;&lt;strong&gt;📌 At a glance&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Role&lt;/strong&gt;: Senior individual contributor owning product design for the Data &amp;amp; Integrations platform, working day to day with",
+      "location": "Remote",
+      "salary": "100000/year",
+      "posted": "2026-12-12",
+      "validThrough": "2027-01-11",
+      "organization": "Cortex",
       "source": "WeWorkRemotely · Design"
     },
     {
