@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T21:50:21.561Z",
+  "generatedAt": "2026-12-13T21:06:44.074Z",
   "count": 11,
   "leads": [
     {
@@ -43,7 +43,7 @@
       "name": "Senior .NET Developer",
       "url": "https://lemon.io",
       "description": "&lt;p&gt;&lt;a href=&quot;https://lemon.io/for-developers/?utm_source=weworkremotely&amp;amp;utm_medium=job_ad&amp;amp;utm_campaign=supply_en_net_react/angular/vue_dec_2026_job_ad&quot;&gt;Lemon.io&lt;/a&gt; helps companies in the US and Eu",
-      "location": "Viet Nam",
+      "location": "Haiti",
       "salary": "0/year",
       "posted": "2026-12-04",
       "validThrough": "2027-01-03",
@@ -100,14 +100,14 @@
     },
     {
       "type": "JobPosting",
-      "name": "Product Designer, Growth",
+      "name": "Product Designer, Terminal",
       "url": "https://weworkremotely.com",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial f",
-      "location": "United States of America",
+      "description": "&lt;h2&gt;&lt;strong&gt;Who we are&lt;/strong&gt;&lt;/h2&gt; &lt;h3&gt;&lt;strong&gt;About Stripe&lt;/strong&gt;&lt;/h3&gt; &lt;p&gt;Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s larges",
+      "location": "TELECOMMUTE",
       "salary": "0/year",
-      "posted": "2026-12-12",
-      "validThrough": "2027-01-11",
-      "organization": "Anthropic",
+      "posted": "2026-12-13",
+      "validThrough": "2027-01-12",
+      "organization": "Stripe",
       "source": "WeWorkRemotely · Design"
     },
     {
