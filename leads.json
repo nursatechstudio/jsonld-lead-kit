@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-20T11:49:43.658Z",
-  "count": 5,
+  "generatedAt": "2026-12-21T14:39:13.646Z",
+  "count": 6,
   "leads": [
     {
       "type": "JobPosting",
-      "name": "Senior UX Designer",
-      "url": "https://seatgeek.com/",
-      "description": "&lt;h3&gt;&lt;strong&gt;What you&amp;rsquo;ll do&lt;/strong&gt;&lt;/h3&gt; &lt;ul&gt; &lt;li&gt;Deeply understand the needs, motivations, and behaviors of fans, sellers, teams, and artists&lt;/li&gt; &lt;li&gt;Set direction by creating clea",
-      "location": "United States of America",
+      "name": "Motion Designer",
+      "url": "https://garden3d.net/",
+      "description": "&lt;p&gt;We are hiring a contract &lt;strong&gt;Motion Designer&lt;/strong&gt; for the garden3d creative collective, to animate everything we ship, from product UIs to case study films.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;http",
+      "location": "TELECOMMUTE",
       "salary": "100000/year",
-      "posted": "2026-09-30",
-      "validThrough": "2026-12-29",
-      "organization": "Seat Geek",
+      "posted": "2026-12-20",
+      "validThrough": "2027-01-19",
+      "organization": "garden3d",
       "source": "WeWorkRemotely · Design"
     },
     {
@@ -22,8 +22,20 @@
       "location": "United States of America",
       "salary": "/year",
       "posted": "2026-10-21",
-      "validThrough": "2026-12-20",
+      "validThrough": "2027-01-19",
       "organization": "Cata-Kor",
+      "source": "WeWorkRemotely · Design"
+    },
+    {
+      "type": "JobPosting",
+      "name": "Senior UX Designer",
+      "url": "https://seatgeek.com/",
+      "description": "&lt;h3&gt;&lt;strong&gt;What you&amp;rsquo;ll do&lt;/strong&gt;&lt;/h3&gt; &lt;ul&gt; &lt;li&gt;Deeply understand the needs, motivations, and behaviors of fans, sellers, teams, and artists&lt;/li&gt; &lt;li&gt;Set direction by creating clea",
+      "location": "United States of America",
+      "salary": "100000/year",
+      "posted": "2026-09-30",
+      "validThrough": "2026-12-29",
+      "organization": "Seat Geek",
       "source": "WeWorkRemotely · Design"
     },
     {
