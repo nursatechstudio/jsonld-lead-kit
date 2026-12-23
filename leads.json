@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T13:42:58.941Z",
+  "generatedAt": "2026-12-23T13:23:36.821Z",
   "count": 6,
   "leads": [
     {
@@ -12,6 +12,18 @@
       "posted": "2026-12-20",
       "validThrough": "2027-01-19",
       "organization": "garden3d",
+      "source": "WeWorkRemotely · Design"
+    },
+    {
+      "type": "JobPosting",
+      "name": "Full-Time Video Editor (Remote, Overseas)",
+      "url": "https://aweinspired.com/",
+      "description": "&lt;h2&gt;About the Role&lt;/h2&gt; &lt;p&gt;Awe Inspired is looking for a full-time, remote video editor based outside the US to help scale our video program as we create more content than ever across the brand. You&#39;ll edit everything ",
+      "location": "TELECOMMUTE",
+      "salary": "25000/year",
+      "posted": "2026-12-22",
+      "validThrough": "2027-01-21",
+      "organization": "Awe Inspired",
       "source": "WeWorkRemotely · Design"
     },
     {
@@ -40,26 +52,14 @@
     },
     {
       "type": "JobPosting",
-      "name": "Professional Learning Instructional Designer, Spanish Literacy Curriculum (Contractor Position)",
-      "url": "http://www.wilsonlanguage.com",
-      "description": "&lt;p&gt;&lt;span&gt;&lt;span&gt;Here at Wilson Language Training, we are committed to working together for our mission to achieve literacy for all. We believe literacy is a fundamental right and should be attainable for all people. We stri",
-      "location": "United States",
-      "salary": "100000/year",
-      "posted": "2026-12-22",
-      "validThrough": "2027-01-21",
-      "organization": "Wilson Language Training",
-      "source": "WeWorkRemotely · Design"
-    },
-    {
-      "type": "JobPosting",
-      "name": "Product Designer, Terminal",
+      "name": "Staff Product Designer, AI Automations and Events",
       "url": "https://weworkremotely.com",
-      "description": "&lt;h2&gt;&lt;strong&gt;Who we are&lt;/strong&gt;&lt;/h2&gt; &lt;h3&gt;&lt;strong&gt;About Stripe&lt;/strong&gt;&lt;/h3&gt; &lt;p&gt;Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s larges",
-      "location": "TELECOMMUTE",
+      "description": "&lt;div&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital",
+      "location": "Remote, Israel; Remote, Poland; Remote, United Kingdom",
       "salary": "0/year",
-      "posted": "2026-12-13",
-      "validThrough": "2027-01-12",
-      "organization": "Stripe",
+      "posted": "2026-12-23",
+      "validThrough": "2027-01-22",
+      "organization": "GitLab",
       "source": "WeWorkRemotely · Design"
     },
     {
