@@ -1,6 +1,6 @@
-# Leads collected — 2026-12-24T13:30:32.083Z
+# Leads collected — 2026-12-25T13:21:12.674Z
 
-Total: **6** leads (from public JSON-LD).
+Total: **7** leads (from public JSON-LD).
 
 | Type | Name | Organization | Salary | Location | Posted | Source |
 |---|---|---|---|---|---|---|
@@ -8,5 +8,6 @@ Total: **6** leads (from public JSON-LD).
 | JobPosting | Full-Time Video Editor (Remote, Overseas) | Awe Inspired | 25000/year | TELECOMMUTE | 2026-12-22 | WeWorkRemotely · Design |
 | JobPosting | Graphic Designer | Cata-Kor | /year | United States of America | 2026-10-21 | WeWorkRemotely · Design |
 | JobPosting | Senior UX Designer | Seat Geek | 100000/year | United States of America | 2026-09-30 | WeWorkRemotely · Design |
+| JobPosting | Senior Designer – Denim | Comfrt | 100000/year | United States | 2026-12-25 | WeWorkRemotely · Design |
 | JobPosting | Staff Product Designer, AI Automations and Events | GitLab | 0/year | Remote, Israel; Remote, Poland; Remote, United Kingdom | 2026-12-23 | WeWorkRemotely · Design |
 | JobPosting | MSP Mac Help Desk Guru (work from home) | Ignition, Inc. | 50000/year | TELECOMMUTE | 2026-10-27 | WeWorkRemotely · DevOps |

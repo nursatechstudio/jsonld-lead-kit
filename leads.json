@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T13:30:32.083Z",
-  "count": 6,
+  "generatedAt": "2026-12-25T13:21:12.674Z",
+  "count": 7,
   "leads": [
     {
       "type": "JobPosting",
@@ -48,6 +48,18 @@
       "posted": "2026-09-30",
       "validThrough": "2026-12-29",
       "organization": "Seat Geek",
+      "source": "WeWorkRemotely · Design"
+    },
+    {
+      "type": "JobPosting",
+      "name": "Senior Designer – Denim",
+      "url": "https://comfrt.com",
+      "description": "&lt;p&gt;&lt;span&gt;&lt;strong&gt;About Us:&lt;/strong&gt;&lt;/span&gt;&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;Comfrt is one of the fastest-growing direct-to-consumer brands, dedicated to blending mental wellness, inclusivity, and elevated ",
+      "location": "United States",
+      "salary": "100000/year",
+      "posted": "2026-12-25",
+      "validThrough": "2027-01-24",
+      "organization": "Comfrt",
       "source": "WeWorkRemotely · Design"
     },
     {
