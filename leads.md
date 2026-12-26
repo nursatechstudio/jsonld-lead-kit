@@ -1,4 +1,4 @@
-# Leads collected — 2026-12-25T13:21:12.674Z
+# Leads collected — 2026-12-26T12:40:31.646Z
 
 Total: **7** leads (from public JSON-LD).
 
